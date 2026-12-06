@@ -91,12 +91,11 @@ export function Footer() {
             </li>
             <li className="flex gap-2.5">
               <Mail className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
-              <a href="mailto:hello@fixora.example" className="hover:text-brand">
-                hello@fixora.example
+              <a href="mailto:shouryashah55@gmail.com" className="hover:text-brand">
+                shouryashah55@gmail.com
               </a>
             </li>
           </ul>
-          <p className="mt-3 text-xs text-primary-foreground/50">The email address is a placeholder.</p>
         </div>
       </div>
 

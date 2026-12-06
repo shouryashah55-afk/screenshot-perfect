@@ -39,7 +39,7 @@ function Contact() {
           {[
             { icon: User, title: "Contact person", text: "Shourya Shah" },
             { icon: Phone, title: "Call us", text: "+91 86902 19537" },
-            { icon: Mail, title: "Email", text: "hello@fixora.example" },
+            { icon: Mail, title: "Email", text: "shouryashah55@gmail.com" },
             { icon: MapPin, title: "Location", text: "Silicon City, Indore" },
           ].map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex gap-4 rounded-2xl border bg-card p-5 shadow-card">
@@ -52,7 +52,6 @@ function Contact() {
               </div>
             </li>
           ))}
-          <li className="text-xs text-muted-foreground">The email address is a placeholder.</li>
         </ul>
 
         <form onSubmit={onSubmit} noValidate className="grid gap-5 rounded-3xl border bg-card p-6 shadow-card sm:grid-cols-2 sm:p-8">
