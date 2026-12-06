@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, User } from "lucide-react";
 import type { FormEvent } from "react";
 import { toast } from "sonner";
 
@@ -37,6 +37,7 @@ function Contact() {
       <section className="container-page grid gap-10 py-16 lg:grid-cols-[1fr_1.4fr]">
         <ul className="space-y-4">
           {[
+            { icon: User, title: "Contact person", text: "Shourya Shah" },
             { icon: Phone, title: "Call us", text: "+91 00000 00000" },
             { icon: Mail, title: "Email", text: "hello@fixora.example" },
             { icon: MapPin, title: "Office", text: "2nd Floor, Sample Business Park, Andheri East, Mumbai 400069" },
@@ -51,7 +52,7 @@ function Contact() {
               </div>
             </li>
           ))}
-          <li className="text-xs text-muted-foreground">These are placeholder contact details.</li>
+          <li className="text-xs text-muted-foreground">The phone number, email and office address are placeholders.</li>
         </ul>
 
         <form onSubmit={onSubmit} noValidate className="grid gap-5 rounded-3xl border bg-card p-6 shadow-card sm:grid-cols-2 sm:p-8">
