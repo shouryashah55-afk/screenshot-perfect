@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All catalog, professional and review data is mock data in `src/data/`; no backend in v1 (user's brief).
+- Visitor state (bookings, demo user, city) goes through the stores in `src/lib/store.ts`, never direct localStorage calls: keeps SSR safe.
+- Bookings open through `useBooking().openBooking()` from `src/components/site/booking.tsx`: one booking flow for every Book Now button.
+- Filters and search text live in the URL via hand-written `validateSearch` with optional keys: no zod-adapter installed.
+- Form rules (Indian mobile, PIN) live in `src/lib/validation.ts` and are tested in `src/test/rules.test.ts`.
