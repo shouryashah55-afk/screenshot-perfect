@@ -8,7 +8,20 @@ export const Route = createFileRoute("/terms")({
   component: Page,
 });
 
-const sections = SECTIONS_terms;
+const sections: [string, string][] = [
+  [
+    "Demo product",
+    "FIXORA is currently a prototype. Bookings are not real service orders and no professional is assigned."
+  ],
+  [
+    "Prices",
+    "All prices are illustrative sample prices and not verified market rates."
+  ],
+  [
+    "Profiles and reviews",
+    "Professionals, verification badges, ratings and reviews are sample content."
+  ]
+];
 
 function Page() {
   return (

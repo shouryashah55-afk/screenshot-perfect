@@ -103,8 +103,17 @@ function BookingFlow({ target, onClose }: { target: BookingTarget; onClose: () =
   const service = category?.services.find((s) => s.slug === serviceSlug);
   if (!category || !service) return null;
 
-  const set = (key: keyof typeof values) => (e: { target: { value: string } }) =>
+  const clearError = (key: string) =>
+    setErrors((prev) => {
+      if (!(key in prev)) return prev;
+      const next = { ...prev };
+      delete next[key];
+      return next;
+    });
+  const set = (key: keyof typeof values) => (e: { target: { value: string } }) => {
     setValues((v) => ({ ...v, [key]: e.target.value }));
+    clearError(key);
+  };
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
@@ -263,6 +272,7 @@ function BookingFlow({ target, onClose }: { target: BookingTarget; onClose: () =
                 {...(date ? { selected: date } : {})}
                 onSelect={(d) => {
                   setDate(d);
+                  clearError("date");
                   setDateOpen(false);
                 }}
                 disabled={{ before: today }}
@@ -285,7 +295,10 @@ function BookingFlow({ target, onClose }: { target: BookingTarget; onClose: () =
                   role="radio"
                   aria-checked={slot === s}
                   disabled={unavailable}
-                  onClick={() => setSlot(s)}
+                  onClick={() => {
+                    setSlot(s);
+                    clearError("slot");
+                  }}
                   className={cn(
                     "h-11 rounded-lg border text-sm font-medium transition-colors",
                     slot === s

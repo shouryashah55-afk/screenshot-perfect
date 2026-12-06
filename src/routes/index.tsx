@@ -42,7 +42,7 @@ function HeroSearch() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="mt-8">
-      <div className="grid gap-2 rounded-2xl border bg-card p-2 shadow-lift sm:grid-cols-[1.3fr_1fr_auto]">
+      <div className="grid gap-2 rounded-2xl border bg-card p-2 shadow-lift sm:grid-cols-[1.12fr_1fr_auto]">
         <label className="flex h-12 items-center gap-2 rounded-xl px-3 focus-within:bg-muted">
           <Search className="size-5 shrink-0 text-muted-foreground" aria-hidden />
           <input
@@ -63,7 +63,7 @@ function HeroSearch() {
             className="min-w-0 flex-1 bg-transparent text-sm outline-hidden placeholder:text-muted-foreground"
           />
         </label>
-        <Button type="submit" variant="brand" size="xl">
+        <Button type="submit" variant="brand" size="xl" className="px-5">
           Search
         </Button>
       </div>
@@ -81,7 +81,7 @@ function Index() {
     <>
       <section className="relative overflow-hidden bg-surface">
         <div className="pointer-events-none absolute -left-40 -top-40 size-[32rem] rounded-full bg-brand/10 blur-3xl" aria-hidden />
-        <div className="container-page relative grid items-center gap-12 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-24">
+        <div className="container-page relative grid items-center gap-12 py-14 lg:grid-cols-[1.2fr_0.9fr] lg:py-24">
           <div className="animate-rise">
             <p className="inline-flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-xs font-semibold text-primary shadow-card">
               <span className="size-2 rounded-full bg-brand" aria-hidden /> Trusted help for every corner of your home

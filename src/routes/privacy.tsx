@@ -8,7 +8,20 @@ export const Route = createFileRoute("/privacy")({
   component: Page,
 });
 
-const sections = SECTIONS_privacy;
+const sections: [string, string][] = [
+  [
+    "What this demo stores",
+    "Bookings, your chosen city and your demo sign-in name are saved only in this browser on your device. Nothing is sent to a server."
+  ],
+  [
+    "Photos and documents",
+    "Files you choose in forms stay on your device and are not uploaded."
+  ],
+  [
+    "Removing your data",
+    "Clearing your browser's site data removes everything this demo has saved."
+  ]
+];
 
 function Page() {
   return (

@@ -214,7 +214,7 @@ export function ProCard({ pro }: { pro: Professional }) {
           </div>
         </div>
       </div>
-      <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+      <dl className="mt-5 grid flex-1 grid-cols-2 content-start gap-x-4 gap-y-3 text-sm">
         <div className="flex items-center gap-2">
           <Star className="size-4 shrink-0 fill-star text-star" aria-hidden />
           <span>
