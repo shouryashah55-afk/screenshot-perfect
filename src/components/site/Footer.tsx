@@ -81,12 +81,12 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-primary-foreground/70">
             <li className="flex gap-2.5">
               <MapPin className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
-              2nd Floor, Sample Business Park, Andheri East, Mumbai 400069
+              Silicon City, Indore
             </li>
             <li className="flex gap-2.5">
               <Phone className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
-              <a href="tel:+910000000000" className="hover:text-brand">
-                +91 00000 00000
+              <a href="tel:+918690219537" className="hover:text-brand">
+                +91 86902 19537
               </a>
             </li>
             <li className="flex gap-2.5">
@@ -96,7 +96,7 @@ export function Footer() {
               </a>
             </li>
           </ul>
-          <p className="mt-3 text-xs text-primary-foreground/50">Placeholder contact details.</p>
+          <p className="mt-3 text-xs text-primary-foreground/50">The email address is a placeholder.</p>
         </div>
       </div>
 

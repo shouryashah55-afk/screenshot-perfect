@@ -38,9 +38,9 @@ function Contact() {
         <ul className="space-y-4">
           {[
             { icon: User, title: "Contact person", text: "Shourya Shah" },
-            { icon: Phone, title: "Call us", text: "+91 00000 00000" },
+            { icon: Phone, title: "Call us", text: "+91 86902 19537" },
             { icon: Mail, title: "Email", text: "hello@fixora.example" },
-            { icon: MapPin, title: "Office", text: "2nd Floor, Sample Business Park, Andheri East, Mumbai 400069" },
+            { icon: MapPin, title: "Location", text: "Silicon City, Indore" },
           ].map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex gap-4 rounded-2xl border bg-card p-5 shadow-card">
               <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-brand-soft text-brand">
@@ -52,7 +52,7 @@ function Contact() {
               </div>
             </li>
           ))}
-          <li className="text-xs text-muted-foreground">The phone number, email and office address are placeholders.</li>
+          <li className="text-xs text-muted-foreground">The email address is a placeholder.</li>
         </ul>
 
         <form onSubmit={onSubmit} noValidate className="grid gap-5 rounded-3xl border bg-card p-6 shadow-card sm:grid-cols-2 sm:p-8">
